@@ -1,6 +1,12 @@
 Sync Word: 0x73
 
-Default modulation settings: TBD
+| Modulation Setting | Value | 
+| ------------------ | ----- |
+| Bandwidth          | 125KHz |
+| Spreading Factor   | 9 |
+| Coding Rate        | 7 |
+| Preamble Length    | 8 |
+
 
 
 | Version | Length | Source  | Destination | Intermediate | Packet Counter | TTL | Options | Type | Message | CRC | 
