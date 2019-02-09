@@ -2,6 +2,8 @@ Welcome to the LARPS wiki! Were you can learn more about the experimental LARPS 
 
 LARPS stands for LoRa Automatic Reporting Packet System. This system makes use of the advanced LoRa (Long Range) CSS (Chrip Spread Spectrum) mode created by Semtech. LARPS research is based on DCC (Digital Control Channel), an experimental digital protocol to coordinate amateur radio resources that was developed in the 1990s.
 
+While intended to be the "killer app" for [HamShield: LoRa Edition](https://www.enhancedradio.com/products/hamshield-lora-edition-high-power), it is also compatible with a wide variety of hardware from various suppliers.
+
 [Operating Theory and Vision](https://github.com/EnhancedRadioDevices/LARPS/wiki/Operating-Theory-and-Vision)
 
 [Network Topology](https://github.com/EnhancedRadioDevices/LARPS/wiki/Network-Topology)
