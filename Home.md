@@ -5,7 +5,11 @@ LARPS stands for LoRa Automatic Reporting Packet System. This system makes use o
 [Operating Theory and Vision](https://github.com/EnhancedRadioDevices/LARPS/wiki/Operating-Theory-and-Vision)
 
 [Network Topology](https://github.com/EnhancedRadioDevices/LARPS/wiki/Network-Topology)
+
 [Packet Types](https://github.com/EnhancedRadioDevices/LARPS/wiki/Packet-Types)
+
 [Available Software](https://github.com/EnhancedRadioDevices/LARPS/wiki/Available-Software)
+
 [Available Hardware](https://github.com/EnhancedRadioDevices/LARPS/wiki/Available-Hardware)
+
 [Pilot Coverage Areas](https://github.com/EnhancedRadioDevices/LARPS/wiki/Pilot-Coverage-Areas)
