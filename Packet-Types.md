@@ -1,5 +1,7 @@
 Sync Word: 0x73
 
+Advised Radio Settings
+
 | Modulation Setting | Value | 
 | ------------------ | ----- |
 | Bandwidth          | 125KHz |
