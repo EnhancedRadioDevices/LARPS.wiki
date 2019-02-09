@@ -1,0 +1,10 @@
+Welcome to the LARPS wiki! Were you can learn more about the experimental LARPS protocol.
+
+LARPS stands for LoRa Automatic Reporting Packet System. This system makes use of the advanced LoRa (Long Range) CSS (Chrip Spread Spectrum) mode created by Semtech. LARPS research is based on DCC (Digital Control Channel), an experimental digital protocol to coordinate amateur radio resources that was developed in the 1990's.
+
+Operating Theory and Vision
+Network Topology
+Packet Types
+Available Software
+Available Hardware
+Pilot Coverage Areas
