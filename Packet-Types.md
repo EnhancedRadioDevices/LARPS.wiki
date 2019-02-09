@@ -1,6 +1,6 @@
-Sync Word: 0x73
+**Advised Radio Settings**
 
-Advised Radio Settings
+LoRa Sync Word: 0x73
 
 | Modulation Setting | Value | 
 | ------------------ | ----- |
@@ -9,7 +9,7 @@ Advised Radio Settings
 | Coding Rate        | 7 |
 | Preamble Length    | 8 |
 
-
+**Packet Structure**
 
 | Version | Length | Source  | Destination | Intermediate | Packet Counter | TTL | Options | Type | Message | CRC | 
 | ------- | ------ | ------  | ----------- | ------------ | -------------- | --- | ------- | ---- | ------- | --- |
