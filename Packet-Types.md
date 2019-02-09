@@ -11,7 +11,7 @@ LoRa Sync Word: 0x73
 
 **Packet Structure**
 
-| Version | Len | Src  | Dest | Repeater | Counter | TTL | Options | Type | Data | CRC | 
+| Version | Len | Src  | Dest | Inter | Counter | TTL | Options | Type | Data | CRC | 
 | ------- | ------ | ------  | ----------- | ------------ | -------------- | --- | ------- | ---- | ------- | --- |
-| 1 | | 1 | 12 |  12 | 12 | 1 | 1 | 1 | 0-211 | 2 |
+| 1 | 1 | 1 | 12 |  12 | 12 | 1 | 1 | 1 | 0-211 | 2 |
 
