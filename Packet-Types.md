@@ -1,4 +1,4 @@
-**Advised Radio Settings**
+## Advised Radio Settings 
 
 LoRa Sync Word: 0x73
 
@@ -9,15 +9,15 @@ LoRa Sync Word: 0x73
 | Coding Rate        | 7 |
 | Preamble Length    | 8 |
 
-**Values in Packets**
+## Values in Packets
 
 Packets are binary safe and contain binary numbers. Callsigns make use of ASCII. Any unused values, including empty callsign space, should be designated as 0x00 (NULL). Any numerical value should be represented in binary. 
 
-**Addressing**
+## Addressing
 
 There are multiple types of addressing permitted within LARPS. These types are: Unicast and Beacon. Unicast is a message intended for a specific recipient. Beacon is a notification for any station in range.
 
-**Packet Structure**
+## Packet Structure
 
 | Version | Len | Src  | Dest | Relay | Count | TTL | Options | Type | Data | CRC | 
 | ------- | ------ | ------  | ----------- | ------------ | -------------- | --- | ------- | ---- | ------- | --- |
