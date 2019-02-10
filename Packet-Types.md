@@ -91,10 +91,24 @@ A variety of packet types are supported with LARPS. Since LARPS is an Open Proto
 
 **Packet Type List**
 
-| Value | Packet Type Description | Status |
-| ----- | ----------------------- | ------ |
-| 0x00  | Reserved                | Active |
-| 0x01  | ACK                     | Active |
-| 0x02  | Position Update         | Active |
-| 0x03  | Weather Update          | Active |
-| 0x04  | Bulletin | |
+| Value | Packet Type               | Description                  | Status |
+| ----- | ------------------------- | -----------------------------| ------ |
+| 0x00  | Reserved                  | Reserved                     | Active |
+| 0x01  | ACK                       | Packet Acknowledgement       | Active |
+| 0x02  | Position Update           | GPS position update          | Active |
+| 0x03  | Weather Update            | Weather station data         | Active |
+| 0x04  | Bulletin                  | News bulletin                | Active |
+| 0x05  | Emergency Alert           | Emergency Alert Message      | Active |
+| 0x06  | Repeater Status           | Repeater information         | Active |
+| 0x07  | Repeater Directory Digest | Directory of local repeaters | Active |
+| 0x08  | Text Message              | Text message between stations| Active |
+| 0x09  | Chatroom Message          | Chatroom message             | Active |
+| 0x0A  | Chatroom Directory        | Directory of chatrooms       | Active |
+| 0x0B  | Broadcast Message         | Message to all stations      | Active |
+| 0x0C  | Beacon                    | Propagation beacon           | Active |
+| 0x0D  | Search Request            | Search for BBS               | Active |
+| 0x0E  | Search Response           | Response for BBS search      | Active |
+| 0x0F  | Active Session            | Transparent Connection       | Active |
+| 0x10  | Last Seen Stations        | Digest of recent stations    | Active |
+| 0x11  | Control Message           | Repeater control messages    | Active |
+| 0x12  | Block                     | Banish or block a callsign   | Active |
