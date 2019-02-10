@@ -173,3 +173,6 @@ Bulletins are free text fields. No advise on formatting at this time. Bulletins 
 
 Emergency alerts are free text fields. They should only be utilized in emergencies. They can also be used to announce weather advisories, watches and warnings.
 
+**0x06 - Repeater Status**
+
+Repeater Status can be used to update 
