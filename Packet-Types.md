@@ -9,9 +9,78 @@ LoRa Sync Word: 0x73
 | Coding Rate        | 7 |
 | Preamble Length    | 8 |
 
+**Values in Packets**
+
+Packets are binary safe and contain binary numbers. Callsigns make use of ASCII. Any unused values, including empty callsign space, should be designated as 0x00 (NULL). Any numerical value should be represented in binary. 
+
+**Addressing**
+
+There are multiple types of addressing permitted within LARPS. These types are: Unicast and Beacon. Unicast is a message intended for a specific recipient. Beacon is a notification for any station in range.
+
 **Packet Structure**
 
 | Version | Len | Src  | Dest | Relay | Count | TTL | Options | Type | Data | CRC | 
 | ------- | ------ | ------  | ----------- | ------------ | -------------- | --- | ------- | ---- | ------- | --- |
 | 1 | 1 | 12 |  12 | 12 | 1 | 1 | 1 | 1 | 0-211 | 2 |
+
+**Verison**
+
+Indicates the packet version. This is version 1, so 0x01 will be used.
+
+**Len**
+
+Complete length of the packet in bytes.
+
+**Src**
+
+Source callsign of the packet
+
+**Dest**
+
+Destination callsign of the packet. 
+
+| Special Callsign | Meaning |
+| ---------------- | ------- |
+| * | Wildcard, a beacon to any station |
+| FINDBBS | Search for bulletin board |
+
+**Relay**
+
+Indicates the station digitpeting the packet. Packet originators should leave this blank.
+
+**Count**
+
+This is the packet count, designated by the originator. It is important to keep this value intact when digipeting, as it allows other stations to identify if they have already digipeted the packet. This prevents routing loops. 
+
+**TTL**
+
+Time to live is decremented on each digipete. This prevents routing loops. While a value of 0-255 is supported, we recommend setting this to 7 when originating a packet, and enforcing the max value of 7 when digipeting. If a packet is received with a 0, it should not be digipeted.
+
+**Options**
+
+Option is a bitmap of options.
+
+| Bit | Option Description |
+| --- | ------------------ |
+| 7   | ACK Requested      |
+| 6   | Do not digipete    |
+| 0-5 | Reserved for future use |
+
+ACK Requested is used when positive verification is required that a packet was received. This should only be utilized in unicast mode. Any ACK Requested with the wildcard destination should never be ACK'ed.
+
+Do not Digipete is used when the originator does not want a packet digipeted. 
+
+0-5 are reserved for future use.
+
+**Type**
+
+Type indicates the packet type. This dictates what is contained in the actual data and how it will be parsed. The types are extensive, so this will be addressed later in the document.
+
+**Data**
+
+Data is a variable length field. It can range from 0 to 211 bytes, depending on the type.
+
+**CRC**
+
+CRC is a 16 bit CRC, which is used to detect errors in the packet. If a CRC is invalid, it should be rejected and ignored. 
 
