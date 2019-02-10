@@ -43,6 +43,7 @@ Destination callsign of the packet.
 | ---------------- | ------- |
 | * | Wildcard, a beacon to any station |
 | FINDBBS | Search for bulletin board |
+| FINDSTATIONS | Search for nearby stations |
 
 **Relay**
 
