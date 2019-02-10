@@ -112,3 +112,64 @@ A variety of packet types are supported with LARPS. Since LARPS is an Open Proto
 | 0x10  | Last Seen Stations        | Digest of recent stations    | Active |
 | 0x11  | Control Message           | Repeater control messages    | Active |
 | 0x12  | Block                     | Banish or block a callsign   | Active |
+
+**0x00 - Reserved**
+
+Not used
+
+**0x01 - ACK**
+
+This is transmitted in response when the "ACK Requested" option is selected. It should only be transmitted for unicast messages to avoid broadcast storms.
+
+**0x02 - Position Update**
+
+This message is used to provide position updates, such as GPS locations of any station.
+
+Data format in text:
+
+[time in UTC],[latitude],[longitude],[altitude],[speed],[direction],[station type]
+
+Station types:
+
+| ascii value | station type description |
+| ----- | ------------------------ |
+| 0     | handheld                 |
+| 1     | pedestrian               |
+| 2     | car                      |
+| 3     | truck                    |
+| 4     | van                      |
+| 5     | emergency vehicle        |
+| 6     | ambulance                |
+| 7     | fire truck               |
+| 8     | command vehicle          |
+| 9     | officer                  |
+| 10    | aircraft                 |
+| 11    | boat                     |
+| 12    | quadcopter UAV           |
+| 13    | fixed wing UAV           |
+| 14    | balloon                  |
+| 15    | float                    |
+| 16    | landmark                 |
+| 17    | road closed              |
+| 18    | accident                 |
+| 19    | hazard                   |
+| 20-255 | reserved for future use |
+
+**0x03 - Weather Update**
+
+Weather updates are still in the definition process, but should utilize METAR format
+
+**0x04 - Bulletin**
+
+Bulletins are free text fields. No advise on formatting at this time. Bulletins can be used (and not limited to) the following:
+
+* Amateur radio items for sale
+* Local nets
+* Swapmeets
+* Club Meetings
+* Any other announcements
+
+**0x05 - Emergency Alert**
+
+Emergency alerts are free text fields. They should only be utilized in emergencies. They can also be used to announce weather advisories, watches and warnings.
+
