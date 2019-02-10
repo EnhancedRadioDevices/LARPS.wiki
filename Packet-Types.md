@@ -175,4 +175,65 @@ Emergency alerts are free text fields. They should only be utilized in emergenci
 
 **0x06 - Repeater Status**
 
-Repeater Status can be used to update 
+Used for local repeater advertisements.
+
+**0x07 - Repeater Directory Digest**
+
+An assembled list of local repeater advertisements, transmitted ideally from a digipeter with broad coverage area.
+
+**0x08 - Text Message**
+
+Free text field for text message between stations. 
+
+**0x09 - Chatroom Message**
+
+Chatroom message for a designated chatroom. The format is text based and is as follows:
+
+#[channel name]:[free form text]
+
+Messages sent directly between stations should just use the text message packet.
+
+**0x0A - Chatroom Directory**
+
+This lists the various chatrooms that are currently being utilized. This directory is ideally analyzed and summerized by a digipeter with a broad coverage area.
+
+The format is a comma delimited just of channels
+
+**0x0B - Broadcast Message**
+
+TBD.
+
+**0x0C - Beacon**
+
+Used for propagation beacon packets. This is a free form text field.
+
+**0x0D - Search Request**
+
+This packet is used to search for nearby BBS stations. BBS stations that wish to identify themselves will listen for this packet type and respond with Search Response (*0x0E).
+
+**0x0E - Search Repsonse**
+
+This packet is transmitted from BBSes in reply to the Search Request. The following text format is to be used:
+
+[BBS callsign],[Frequency],[Description]
+
+**0x0F - Transparent Connection**
+
+This packet is used for transparent connections between stations, typically between a BBS and a client. It is also advised that while a connection request can be made on the default LARPS channel, the connection should continue on an alternate frequency. 
+
+The first byte in the data field designates the type of transparent connection packet that is being utilized. The remainder of the field can be used for free form text, binary safe, between the two stations.
+
+| Value | Data Type        | Description |
+| ----- | ---------------- | --------------------------------------------------------------------------- |
+| 0x00  | Reserved         | Reserved                                                                    |
+| 0x01  | Connect Request  | Request a connection to the rmeote station                                  |
+| 0x02  | Connect Accepted | Accept connection, contains frequency in Hz in ASCII number                 | 
+| 0x03  | Connect Rejected | Connection rejected, free form text for reason                              |
+| 0x04  | Ping             | Keep alive message, used after frequency switching, with text to reply with |
+| 0x05  | Pong             | Response to ping, free form text containing what was pinged with            |
+| 0x06  | Frequency        | Force frequency change, contains frequency in Hz in ASCII number            |
+| 0x07  | Text             | Free form text that is used during the session, binary safe                 |
+| 0x08  | Disconnection    | Either station can send a disconnection message, disconnecting the session  |
+
+Values 0x09-0xFF are reserved.
+
