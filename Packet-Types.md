@@ -85,3 +85,16 @@ Data is a variable length field. It can range from 0 to 211 bytes, depending on 
 
 CRC is a 16 bit CRC, which is used to detect errors in the packet. If a CRC is invalid, it should be rejected and ignored. 
 
+## Packet Types
+
+A variety of packet types are supported with LARPS. Since LARPS is an Open Protocol, additional types can be added by the community. However, since protocol integrity is extremely important, non-specified protocol types should not be supported until community consensus. 
+
+**Packet Type List**
+
+| Value | Packet Type Description | Status |
+| ----- | ----------------------- | ------ |
+| 0x00  | Reserved                | Active |
+| 0x01  | ACK                     | Active |
+| 0x02  | Position Update         | Active |
+| 0x03  | Weather Update          | Active |
+| 0x04  | Bulletin | |
