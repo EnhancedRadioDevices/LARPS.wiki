@@ -217,7 +217,7 @@ This packet is transmitted from BBSes in reply to the Search Request. The follow
 
 [BBS callsign],[Frequency],[Description]
 
-**0x0F - Transparent Connection**
+**0x0F - Active Session**
 
 This packet is used for transparent connections between stations, typically between a BBS and a client. It is also advised that while a connection request can be made on the default LARPS channel, the connection should continue on an alternate frequency. 
 
@@ -236,4 +236,16 @@ The first byte in the data field designates the type of transparent connection p
 | 0x08  | Disconnection    | Either station can send a disconnection message, disconnecting the session  |
 
 Values 0x09-0xFF are reserved.
+
+**0x10 - Last Seen Stations**
+
+Digest from a digipeter with a broad coverage area. Contains a comma delimited list of recently heard stations. 
+
+**0x11 - Control Message**
+
+TBD. Used to control remote digipeters, voice repeaters, and other stations.
+
+**0x12 - Block**
+
+Optional message used to prune misbehaving stations participating within the mesh network. Data field contains the callsign in question. 
 
