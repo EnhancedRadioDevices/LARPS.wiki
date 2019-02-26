@@ -1,4 +1,4 @@
-Several pilot coverage areas are underway. If you wish to add a location, please let us know. 
+Several pilot coverage areas are underway. If you wish to add a location, please let us know. Pilot locations feature at least one digipeting station, as well as LARPS Internet Gateway.
 
 # Active
 
