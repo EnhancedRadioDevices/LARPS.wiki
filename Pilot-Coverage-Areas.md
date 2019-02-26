@@ -2,18 +2,14 @@ Several pilot coverage areas are underway. If you wish to add a location, please
 
 # Active
 
-1. United States
-i. Test
-
 ## United States
-### New Jersey
-#### Cape May, NJ
+
+1. Cape May, New Jersey
 
 # Planning Phase
 
 ## United States
 
-### Pennsylvania
-#### Philadelphia 
-### Washington 
-#### Seattle
+1. Philadelphia, Pennsylvania
+2. Seattle, Washington
+
