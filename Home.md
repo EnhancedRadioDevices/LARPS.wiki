@@ -15,3 +15,5 @@ While intended to be the "killer app" for [HamShield: LoRa Edition](https://www.
 [Available Hardware](https://github.com/EnhancedRadioDevices/LARPS/wiki/Available-Hardware)
 
 [Pilot Coverage Areas](https://github.com/EnhancedRadioDevices/LARPS/wiki/Pilot-Coverage-Areas)
+
+[LARPS Library](https://github.com/EnhancedRadioDevices/LARPS/wiki/LARPS-Library)
