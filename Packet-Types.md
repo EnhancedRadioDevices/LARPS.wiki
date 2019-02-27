@@ -227,7 +227,7 @@ The first byte in the data field designates the type of transparent connection p
 | Value | Data Type        | Description |
 | ----- | ---------------- | --------------------------------------------------------------------------- |
 | 0x00  | Reserved         | Reserved                                                                    |
-| 0x01  | Connect Request  | Request a connection to the rmeote station                                  |
+| 0x01  | Connect Request  | Request a connection to the remote station                                  |
 | 0x02  | Connect Accepted | Accept connection, contains frequency in Hz in ASCII number                 | 
 | 0x03  | Connect Rejected | Connection rejected, free form text for reason                              |
 | 0x04  | Ping             | Keep alive message, used after frequency switching, with text to reply with |
