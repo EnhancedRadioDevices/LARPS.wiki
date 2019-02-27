@@ -5,7 +5,7 @@ LoRa Sync Word: 0x73
 | Modulation Setting | Value | 
 | ------------------ | ----- |
 | Bandwidth          | 125KHz |
-| Spreading Factor   | 9 |
+| Spreading Factor   | 12 |
 | Coding Rate        | 7 |
 | Preamble Length    | 8 |
 
