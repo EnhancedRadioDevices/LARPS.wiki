@@ -153,7 +153,8 @@ Station types:
 | 17    | road closed              |
 | 18    | accident                 |
 | 19    | hazard                   |
-| 20-255 | reserved for future use |
+| 20    | Perimeter Marker         |
+| 21-255 | reserved for future use |
 
 **0x03 - Weather Update**
 
