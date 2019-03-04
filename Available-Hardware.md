@@ -1,6 +1,6 @@
 # Hardware 
 
-It is suggested that 1 watt is utilized for LARPS transmissions. Current implementations make use of HamShield: LoRa Edition.
+It is suggested that at least 1 watt is utilized for LARPS transmissions. Current implementations make use of HamShield: LoRa Edition. There are also a variety of 100mW RF modules available for the 440MHz / 70cm band that can also be used.
 
 ## Supplier List
 
