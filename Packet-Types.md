@@ -5,9 +5,13 @@ LoRa Sync Word: 0x73
 | Modulation Setting | Value | 
 | ------------------ | ----- |
 | Bandwidth          | 125KHz |
-| Spreading Factor   | 12 |
+| Spreading Factor   | 8 |
 | Coding Rate        | 7 |
 | Preamble Length    | 8 |
+
+## Current Radio Implementation
+
+LARPS makes use of the RadioHead library, which implements a different sync word as well as addressing system. Spreading factor is set to 8, although we may switch to 12 at some point. More testing needs to be done for range vs. speed. The sync word is set to the RadioHead default for now.
 
 ## Values in Packets
 
@@ -112,6 +116,7 @@ A variety of packet types are supported with LARPS. Since LARPS is an Open Proto
 | 0x10  | Last Seen Stations        | Digest of recent stations    | Active |
 | 0x11  | Control Message           | Repeater control messages    | Active |
 | 0x12  | Block                     | Banish or block a callsign   | Active |
+| 0x13  | Game Session              | Game session                 | Active |
 
 **0x00 - Reserved**
 
@@ -250,3 +255,6 @@ TBD. Used to control remote digipeters, voice repeaters, and other stations.
 
 Optional message used to prune misbehaving stations participating within the mesh network. Data field contains the callsign in question. 
 
+**0x13 - Game Session**
+
+This packet type is used for a variety of experimental games. Simple turn-based games, drawing applications, and other applications are being evaluated. This packet type will eventually have a structure that will allow discovery of players, start and stop of game sessions, registered games in a game id, as well as free form data fields for the specific application.
