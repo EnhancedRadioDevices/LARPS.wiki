@@ -117,6 +117,9 @@ A variety of packet types are supported with LARPS. Since LARPS is an Open Proto
 | 0x11  | Control Message           | Repeater control messages    | Active |
 | 0x12  | Block                     | Banish or block a callsign   | Active |
 | 0x13  | Game Session              | Game session                 | Active |
+| 0x14  | Time                      | Current time packet          | Active |
+| 0x15  | Image                     | Image transport              | Active |
+| 0x16  | Battery                   | Battery voltage update       | Active |
 
 **0x00 - Reserved**
 
@@ -258,3 +261,15 @@ Optional message used to prune misbehaving stations participating within the mes
 **0x13 - Game Session**
 
 This packet type is used for a variety of experimental games. Simple turn-based games, drawing applications, and other applications are being evaluated. This packet type will eventually have a structure that will allow discovery of players, start and stop of game sessions, registered games in a game id, as well as free form data fields for the specific application.
+
+**0x14 - Time**
+
+This packet contains the time in epoch UTC
+
+**0x15 - Image**
+
+This packet type contains the higher layer protocol which manages reliable image transmission.
+
+**0x16 - Battery**
+
+This packet type provides battery voltage in ASCII numeric format, which may contain a floating point.
